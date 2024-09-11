@@ -1,6 +1,6 @@
 0. [Introduction](Home)   
-1. Background   
-2. The existing correspondent banking model   
+1. [Background](Background)   
+2. [The existing correspondent banking model](Current model)   
 3. The `so|cash` framework    
   3.1. Interbank instruction between smart contracts   
   3.2. User to bank convention to a standard API  
