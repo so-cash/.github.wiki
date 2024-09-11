@@ -1,14 +1,14 @@
-[Introduction](./Home.md)
-1. Background
-2. The existing correspondent banking model
-3. The `so|cash` framework 
-  3.1. Interbank instruction between smart contracts
-  3.2. User to bank convention to a standard API
-  3.3. The interfacing between bank back office module and the internal systems
-4. `so|cash` framework use cases
-  4.1. Interbank settlement 
-  4.2. The `so|cash` framework used in DvP
-  4.2. Paying tokenized invoices
-  4.3. Instant pFX
+0. [Introduction](Home)   
+1. Background   
+2. The existing correspondent banking model   
+3. The `so|cash` framework    
+  3.1. Interbank instruction between smart contracts   
+  3.2. User to bank convention to a standard API  
+  3.3. The interfacing between bank back office module and the internal systems   
+4. `so|cash` framework use cases  
+4.1. Interbank settlement   
+4.2. The `so|cash` framework used in DvP   
+4.2. Paying tokenized invoices   
+4.3. Instant pFX   
 
 
