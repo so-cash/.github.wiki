@@ -1,4 +1,4 @@
-[Introduction](./home.md)
+[Introduction](./Home.md)
 1. Background
 2. The existing correspondent banking model
 3. The `so|cash` framework 
