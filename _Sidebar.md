@@ -8,7 +8,7 @@
 4. `so|cash` framework use cases  
 4.1. [Interbank settlement](Interbank-settlement)   
 4.2. [The `so|cash` framework used in DvP](DVP-usecase)   
-4.2. Paying tokenized invoices   
-4.3. Instant pFX   
+4.2. [Paying tokenized invoices](Paying-invoices)   
+4.3. [Instant payment with FX](Instant-pFX)   
 
 
