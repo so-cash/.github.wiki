@@ -42,3 +42,6 @@ A high level representation of an account smart contract and a bank back office 
                               Bank program           
                                                            
 ```
+
+This section details some elements of this diagram, but to get more details go to the [contracts documentation](https://github.com/so-cash/contracts).
+
