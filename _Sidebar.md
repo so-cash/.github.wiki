@@ -6,7 +6,7 @@
   3.2. [User to bank - convention for a standard API](User-to-bank)  
   3.3. [The interfacing between bank back office module and the internal systems](Back-office-interface)   
 4. `so|cash` framework use cases  
-4.1. Interbank settlement   
+4.1. [Interbank settlement](Interbank-settlement)   
 4.2. [The `so|cash` framework used in DvP](DVP-usecase)   
 4.2. Paying tokenized invoices   
 4.3. Instant pFX   
