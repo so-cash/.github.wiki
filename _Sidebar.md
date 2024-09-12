@@ -8,7 +8,7 @@
   3.4. [Contracts documentation](https://github.com/so-cash/contracts)
 4. `so|cash` framework use cases  
 4.1. [Interbank settlement](Interbank-settlement)   
-4.2. [The `so|cash` framework used in DvP](DVP-usecase)   
+4.2. [The `so|cash` framework used in DvP](DVP-use-case)   
 4.3. [Paying tokenized invoices](Paying-invoices)   
 4.4. [Instant payment with FX](Instant-pFX)   
 
